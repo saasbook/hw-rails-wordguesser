@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby '>= 3.3.8'
 
-gem 'rails', '~> 7.2.3'
+gem 'rails', '~> 7.2.4'
 
 # The Puma web server, which `rails server` starts [https://github.com/puma/puma]
 gem 'puma', '>= 5.0'

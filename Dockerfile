@@ -8,7 +8,7 @@
 # copies to the root of the generated starter repo, which is the build context
 # the COPY paths below are relative to. (This chip has no solutions/ app: the
 # starter code is the complete, working app that students read and run.)
-FROM ruby:3.3.8
+FROM ruby:3.3.13
 
 RUN gem install bundler
 
